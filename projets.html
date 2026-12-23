@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Mohammed El Ouarguly, étudiant en ingénierie informatique à l'ISTY, ancien étudiant en CPGE MP2I/MPI.">
+<meta name="theme-color" content="#0c1019">
+<title>Projets — Mohammed El Ouarguly</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="projets.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header">
+<div class="nav-container">
+<a class="brand" href="index.html#accueil" aria-label="Mohammed El Ouarguly, accueil"><span class="brand-mark">M<span>.</span></span><span class="brand-name">Mohammed<br>El Ouarguly</span></a>
+<button class="nav-toggle" aria-label="Afficher le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+<nav id="navigation" aria-label="Navigation principale">
+<a href="index.html#accueil">Accueil</a><a href="index.html#parcours">Parcours</a><a href="index.html#competences">Compétences</a><a href="projets.html" class="active" aria-current="page">Projets</a>
+</nav>
+<a href="index.html#contact" class="header-contact">Contact</a>
+</div>
+</header>
+<main id="main">
+<section class="section wrap" id="travaux">
+<div class="section-heading"><span class="eyebrow"><span></span> MOHAMMED EL OUARGULY</span><h1>Mes <em>projets.</em></h1><p>Du réseau social de l’ISTY à la conception d’un SDK mobile, voici mes travaux en équipe et mes études personnelles.</p></div>
+<nav class="jump" aria-label="Accès aux projets"><a href="#istudiant">iStudiant</a><a href="#sdk">SDK mobile</a><a href="#lorenzaccio">Lorenzaccio</a><a href="#supernova">Cosmologie</a><a href="#tp">Travaux pratiques</a></nav>
+<article id="istudiant" class="feature"><div><span class="eyebrow">PROJET ÉTUDIANT · ISTY</span><h2>iStudiant</h2><h3>À l’origine de l’idée et chef de projet</h3><p>Une annonce dans un groupe, un cours dans un autre, une discussion ailleurs… J’ai imaginé iStudiant pour réunir les échanges des étudiants de l’ISTY au même endroit.</p>
+<p>J’ai coordonné une équipe de quatre étudiants, de la définition des besoins à la démonstration de notre bêta web, de février à avril 2026.</p>
+<div class="tags"><span>React · Vite</span><span>Node.js</span><span>Supabase</span><span>PostgreSQL</span><span>UML</span></div>
+<details><summary>Du cahier des charges à la bêta</summary>
+<h4>Conception et organisation</h4><p>Nous avons décrit les parcours des utilisateurs, modélisé les classes en UML et préparé les maquettes dans Figma. Un diagramme de Gantt nous a permis de répartir les tâches et de suivre quatre sprints.</p>
+<h4>Ce que permet la bêta web</h4><p>Les étudiants peuvent personnaliser leur profil, publier dans le fil d’actualité, commenter, ajouter des amis et discuter en privé ou en groupe.</p>
+<h4>Ce qui reste à développer</h4><p>Le cahier des charges prévoit aussi une application mobile, le partage de documents et un espace pour les événements. La vérification par certificat de scolarité et le chiffrement des messages restent à traiter.</p></details></div>
+<div class="orbit" aria-hidden="true"><b>iS</b><i></i><i></i><i></i></div></article>
+<div class="section-heading"><span class="eyebrow"><span></span> TRAVAUX PLURIDISCIPLINAIRES</span><h2>Études et <em>lectures.</em></h2></div>
+<div class="studies">
+<article id="sdk"><div class="cover game" aria-hidden="true"><div>★</div><b></b></div><span class="project-label">Produit mobile · Étude collective</span><h3>SDK de gamification mobile</h3><p>Avec trois coéquipiers, j’ai étudié un kit de développement (SDK) qui permettrait aux applications mobiles de faire évoluer un avatar au fil des objectifs atteints.</p><details><summary>Explorer le concept</summary><p>Dans une application d’apprentissage, un dragon pourrait grandir à chaque séance. Notre rapport examine l’intégration du SDK, le modèle d’abonnement pour les éditeurs et le risque de décourager les utilisateurs après une absence.</p></details></article>
+<article id="lorenzaccio"><div class="cover theatre" aria-hidden="true">Lorenzaccio</div><span class="project-label">Français · Travail en binôme</span><h3>Faire croire dans <i>Lorenzaccio</i></h3><p>Avec Adam, j’ai étudié comment Alfred de Musset met la confiance à l’épreuve dans la Florence du XVIᵉ siècle. Que reste-t-il de la foi quand chacun joue un rôle ?</p><details><summary>Lire le plan de l’exposé</summary><ol><li>La manipulation politique comme moyen de faire croire.</li><li>L’hypocrisie religieuse et la remise en question de la foi.</li><li>Les illusions amoureuses et la confiance trahie.</li></ol></details></article>
+<article id="supernova"><div class="cover space" aria-hidden="true"></div><span class="project-label">Lecture scientifique · Cosmologie</span><h3>Supernovæ et énergie noire</h3><p>Comment la lumière d’une étoile qui explose renseigne-t-elle sur l’expansion de l’Univers ? Dans cet article, Nicolas Regnault explique le rôle des supernovæ de type Ia.</p><details><summary>Comprendre la mesure</summary><p>Les astronomes estiment la distance de ces supernovæ grâce à leur luminosité. En comparant cette distance au décalage spectral, ils peuvent retracer l’histoire de l’expansion de l’Univers et étudier son accélération.</p></details></article>
+</div>
+<div class="section-heading" id="tp"><span class="eyebrow"><span></span> TRAVAUX ACADÉMIQUES</span><h2>La théorie, <em>en pratique.</em></h2><p>Un aperçu des exercices et travaux pratiques abordés en formation.</p></div>
+<div class="filters" role="group" aria-label="Filtrer les travaux"><button class="filter active" data-filter="all" aria-pressed="true">Tous</button><button class="filter" data-filter="algorithmique" aria-pressed="false">Algorithmique</button><button class="filter" data-filter="systemes" aria-pressed="false">Systèmes</button><button class="filter" data-filter="reseaux" aria-pressed="false">Réseaux</button></div>
+<div class="projects">
+<article class="project" data-category="algorithmique">
+<div class="project-visual logic"><div class="visual-caption">RECHERCHE DICHOTOMIQUE</div><div class="tree"><div class="tree-root">T[0 ... n−1]</div><div class="tree-stem"></div><div class="tree-children"><span>Partie gauche</span><span>Partie droite</span></div><div class="complexity">O(log n)</div></div></div>
+<div class="project-content"><span class="project-label">Algorithmique · TD</span><h3>Récursivité et complexité</h3><p>Étude des listes, des récurrences et des méthodes de résolution efficaces.</p><div class="tags"><span>Pseudo-code</span><span>Big O</span></div><button class="detail-button" data-project="algo">Voir le sujet <span>+</span></button></div></article>
+<article class="project" data-category="systemes">
+<div class="project-visual memory"><div class="visual-caption">DÉBOGAGE MÉMOIRE</div><pre><span>$ valgrind ./programme</span>
+<span class="pink">== HEAP SUMMARY ==</span>
+    allocations
+    memory access
+    memory leaks
+<span class="green">› analyser &amp; corriger</span></pre></div>
+<div class="project-content"><span class="project-label">Systèmes · TP</span><h3>Débogage mémoire en C</h3><p>Identification d’erreurs d’accès et de fuites de mémoire dans des programmes C.</p><div class="tags"><span>C</span><span>Valgrind</span></div><button class="detail-button" data-project="memory">Voir le sujet <span>+</span></button></div></article>
+<article class="project" data-category="reseaux">
+<div class="project-visual network"><div class="visual-caption">ADRESSAGE IP</div><div class="network-map"><div class="node server">Routeur <small>192.168.1.1</small></div><div class="connection"></div><div class="clients"><div class="node">PC 01</div><div class="node">PC 02</div></div><div class="subnet">192.168.1.0 / 24</div></div></div>
+<div class="project-content"><span class="project-label">Réseaux · TP</span><h3>Adressage et sous-réseaux IPv4</h3><p>Compréhension des masques réseau et de la communication entre hôtes.</p><div class="tags"><span>IPv4</span><span>Packet Tracer</span></div><button class="detail-button" data-project="network">Voir le sujet <span>+</span></button></div></article>
+</div><p class="project-note">Les visuels illustrent les notions étudiées, et ne sont pas des captures de projets déployés.</p>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a href="index.html" class="brand"><span class="brand-mark">M<span>.</span></span><span>Mohammed El Ouarguly</span></a><span>© 2026 Mohammed El Ouarguly</span><a href="#main">Retour en haut</a></div></footer>
+<dialog id="project-dialog"><div class="dialog-inner"><button class="dialog-close" aria-label="Fermer">×</button><span class="eyebrow" id="dialog-category"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Notions abordées</h3><ul id="dialog-list"></ul><div id="dialog-example" class="example"></div></div></dialog>
+</body></html>

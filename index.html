@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Mohammed El Ouarguly, étudiant en ingénierie informatique à l'ISTY, ancien étudiant en CPGE MP2I/MPI.">
+<meta name="theme-color" content="#0c1019">
+<title>Mohammed El Ouarguly — Ingénierie informatique</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header">
+<div class="nav-container">
+<a class="brand" href="#accueil" aria-label="Mohammed El Ouarguly, accueil"><span class="brand-mark">M<span>.</span></span><span class="brand-name">Mohammed<br>El Ouarguly</span></a>
+<button class="nav-toggle" aria-label="Afficher le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+<nav id="navigation" aria-label="Navigation principale">
+<a href="#accueil" class="active">Accueil</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="projets.html">Projets</a>
+</nav>
+<a href="#contact" class="header-contact">Contact</a>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" id="accueil">
+<div class="hero-content">
+<div class="availability"><i></i> Étudiant ingénieur · Île-de-France</div>
+<h1>Mohammed<br><span>El Ouarguly.</span></h1>
+<p class="hero-role">Ingénierie informatique <span>×</span> Mathématiques</p>
+<p class="hero-description">Après une prépa MP2I puis MPI au lycée Kastler de Denain, je poursuis mes études d’ingénieur à l’ISTY, au sein de l’UVSQ et de l’Université Paris-Saclay. J’ai imaginé iStudiant, le réseau social de notre école, et j’en dirige le projet.</p>
+<div class="hero-actions"><a class="button primary" href="#parcours">Découvrir mon parcours</a><a class="button secondary" href="projets.html">Voir mes projets</a></div>
+<div class="hero-meta"><span><span class="meta-label">FORMATION ACTUELLE</span><strong>ISTY — UVSQ</strong></span><span><span class="meta-label">OBJECTIF</span><strong>Alternance Data Engineering</strong></span></div>
+</div>
+<div class="hero-art" aria-label="Présentation technique du parcours de Mohammed">
+<canvas aria-hidden="true"></canvas><div class="art-glow"></div>
+<div class="terminal">
+<div class="terminal-bar"><div class="dots"><i></i><i></i><i></i></div><span>~/mohammed/profile.py</span><span class="terminal-lang">PY</span></div>
+<div class="terminal-body">
+<pre><span class="ln">01</span> <span class="kw">class</span> <span class="type">EngineerStudent</span>:
+<span class="ln">02</span>   name = <span class="str">"Mohammed El Ouarguly"</span>
+<span class="ln">03</span>   school = <span class="str">"ISTY · UVSQ"</span>
+<span class="ln">04</span>   year = <span class="str">"IATIC3"</span>
+<span class="ln">05</span>
+<span class="ln">06</span>   foundations = [
+<span class="ln">07</span>     <span class="str">"MP2I / MPI"</span>,
+<span class="ln">08</span>     <span class="str">"Mathematics"</span>,
+<span class="ln">09</span>     <span class="str">"Computer Science"</span>
+<span class="ln">10</span>   ]
+<span class="ln">11</span>
+<span class="ln">12</span>   <span class="kw">def</span> <span class="func">next_step</span>(self):
+<span class="ln">13</span>     <span class="kw">return</span> <span class="str">"Data Engineering"</span></pre>
+<div class="terminal-output"><span>&gt;&gt;&gt; EngineerStudent().next_step()</span><br><span class="prompt">›</span> <span class="str">Data Engineering</span><span class="cursor"></span></div>
+</div>
+</div>
+<div class="floating-note"><span class="note-icon">∑</span><div><small>MON APPROCHE</small><strong>Comprendre. Construire.</strong></div></div>
+</div>
+</section>
+<div class="tech-strip"><div class="wrap strip-inner"><span class="strip-label">ENVIRONNEMENT TECHNIQUE</span><div class="tech-items"><span>C / C++</span><span>Python</span><span>SQL</span><span>Linux</span><span>Git</span><span>Réseaux</span><span>Mathématiques</span></div></div></div>
+<section class="section wrap" id="parcours">
+<div class="section-heading"><span class="eyebrow"><span></span> MON PARCOURS</span><h2>De la prépa à <em>l’ingénierie.</em></h2><p>Une formation scientifique exigeante, prolongée par une spécialisation en informatique.</p></div>
+<div class="journey">
+<article class="journey-card"><div class="journey-top"><span class="year">MP2I puis MPI</span><span class="school-code">CPGE</span></div><div class="journey-title"><span class="journey-icon">∫</span><div><h3>Prépa scientifique · CPGE</h3><p>Lycée Kastler · Denain</p></div></div><p>En MP2I, j’ai appris à traduire un problème de maths en algorithme. En MPI, j’ai approfondi la démonstration et l’analyse de complexité pour expliquer pourquoi une solution fonctionne et combien elle coûte.</p><div class="tags"><span>Mathématiques</span><span>Algorithmique</span><span>Sciences</span></div></article>
+<article class="journey-card current"><div class="journey-top"><span class="year">2026 — 2027</span><span class="school-code now"><i></i> En cours</span></div><div class="journey-title"><span class="journey-icon code-icon">&lt;/&gt;</span><div><h3>Cycle ingénieur informatique</h3><p>ISTY · UVSQ · Université Paris-Saclay</p></div></div><p>En IATIC3, je travaille sur la programmation en C, les systèmes d’exploitation et les réseaux. Avec iStudiant, j’apprends aussi à diriger un projet d’équipe.</p><div class="logos"><a href="https://www.isty.uvsq.fr/"><img src="isty.png" alt="ISTY"></a><a href="https://www.universite-paris-saclay.fr/"><img src="saclay.svg" alt="Université Paris-Saclay"></a></div><div class="tags"><span>Génie logiciel</span><span>UML</span><span>Systèmes</span><span>Réseaux</span></div></article>
+</div>
+<div class="direction"><div><span class="eyebrow">PROCHAINE ÉTAPE</span><h3>Data Engineering</h3><p>Je souhaite m’orienter vers l’ingénierie des données et les systèmes qui permettent de les traiter, en visant une alternance à partir de septembre 2027.</p></div><a class="button secondary" href="#contact">Échangeons sur mon profil</a></div>
+</section>
+<section class="section skills-section" id="competences"><div class="wrap">
+<div class="section-heading"><span class="eyebrow"><span></span> COMPÉTENCES</span><h2>Les bases pour <em>aller plus loin.</em></h2><p>Domaines étudiés et outils utilisés au cours de ma formation.</p></div>
+<div class="skills-grid">
+<article class="skill"><span class="skill-symbol">{ }</span><h3>Programmation</h3><p>Structures de données, programmation procédurale et résolution de problèmes.</p><div class="tags"><span>C</span><span>C++</span><span>Python</span></div></article>
+<article class="skill"><span class="skill-symbol">O(n)</span><h3>Algorithmique</h3><p>Récursivité, diviser pour régner, listes et analyse de complexité.</p><div class="tags"><span>Récursion</span><span>Complexité</span><span>Structures</span></div></article>
+<article class="skill"><span class="skill-symbol">$_</span><h3>Systèmes</h3><p>Gestion de la mémoire, processus, compilation et débogage.</p><div class="tags"><span>Linux</span><span>GCC</span><span>Valgrind</span></div></article>
+<article class="skill"><span class="skill-symbol">⊙</span><h3>Réseaux</h3><p>Adressage IPv4, sous-réseaux et principes de communication.</p><div class="tags"><span>IPv4</span><span>TCP/IP</span><span>Packet Tracer</span></div></article>
+<article class="skill"><span class="skill-symbol">DB</span><h3>Données</h3><p>Modélisation des données et utilisation de PostgreSQL avec Supabase pour iStudiant.</p><div class="tags"><span>SQL</span><span>Python</span><span>Data Engineering</span></div></article>
+<article class="skill"><span class="skill-symbol">∑</span><h3>Mathématiques</h3><p>Analyse, algèbre, arithmétique et démonstrations.</p><div class="tags"><span>Logique</span><span>Analyse</span><span>Algèbre</span></div></article>
+<article class="skill"><span class="skill-symbol">PM</span><h3>Gestion de projet</h3><p>Je porte l’idée d’iStudiant et je coordonne le travail de l’équipe.</p><div class="tags"><span>Scrum</span><span>Gantt</span><span>UML</span></div></article>
+<article class="skill"><span class="skill-symbol">Git</span><h3>Outils de développement</h3><p>Gestion des versions avec Git et GitHub, compilation et travail en ligne de commande.</p><div class="tags"><span>Git</span><span>VS Code</span><span>PowerShell</span></div></article>
+<article class="skill"><span class="skill-symbol">ms</span><h3>Analyse de performances</h3><p>Étude du temps d’exécution et de la consommation mémoire des programmes.</p><div class="tags"><span>perf</span><span>Valgrind</span></div></article>
+</div></div></section>
+<section class="contact-section" id="contact"><div class="wrap contact-inner"><div><span class="eyebrow"><span></span> CONTACT</span><h2>Construisons<br><em>la suite.</em></h2><p>Je souhaite poursuivre mon parcours vers le data engineering et reste ouvert aux opportunités d’alternance en ingénierie informatique.</p></div><div class="contact-card"><div class="contact-avatar">ME<span>.</span></div><h3>Mohammed El Ouarguly</h3><p>Étudiant ingénieur · ISTY–UVSQ</p><p class="contact-placeholder">Mes coordonnées professionnelles seront ajoutées ici.</p><button class="button secondary" id="copy-profile">Copier ma présentation</button><p class="copy-status" role="status" id="copy-status"></p></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a href="#accueil" class="brand"><span class="brand-mark">M<span>.</span></span><span>Mohammed El Ouarguly</span></a><span>© 2026 Mohammed El Ouarguly</span><a href="#accueil">Retour en haut</a></div></footer>
+<dialog id="project-dialog"><div class="dialog-inner"><button class="dialog-close" aria-label="Fermer">×</button><span class="eyebrow" id="dialog-category"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Notions abordées</h3><ul id="dialog-list"></ul><div id="dialog-example" class="example"></div></div></dialog>
+</body></html>
