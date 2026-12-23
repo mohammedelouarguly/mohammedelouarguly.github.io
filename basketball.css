@@ -1,0 +1,12 @@
+.court{max-width:980px;padding-block:60px}.intro,.controls{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}.intro{margin-bottom:36px}.court h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.07em;margin:10px 0}.court h1 span,.court .eyebrow{color:#ff9162}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}.shot{display:block;width:100%;border:0;background:url(basketball.webp) no-repeat;padding:0;border-radius:12px;transition:transform .28s;animation:enter .5s ease-out}.photos button:hover{transform:translateY(-5px)}.court dialog{padding:42px 14px 12px;width:min(410px,90vw,54vh)}.controls{margin-top:12px;gap:5px;font-size:14px}.controls button{border:none;background:#27314a;color:white;padding:7px;border-radius:6px}@media(max-width:700px){.photos{grid-template-columns:1fr 1fr;gap:8px}.court{padding-block:34px}}
+.offers{background:linear-gradient(115deg,#291916,#171b29 50%);border:1px solid #443134;border-radius:20px;padding:26px;margin:0 0 42px}
+.offer-intro{display:flex;align-items:center;gap:26px;margin-bottom:24px}
+.offer-intro strong{font:900 clamp(74px,9vw,112px)/1 Arial,sans-serif;letter-spacing:-.09em;color:#ff9162;animation:enter .6s ease-out}
+.offer-intro h2{font-size:clamp(23px,3vw,34px);line-height:1.12}
+.offer-intro p{margin-top:10px;max-width:680px;color:#c0c6d6}
+.universities{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.universities a{background:#0d121f;border:1px solid #2e3548;border-radius:12px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.35;font-size:14px;font-weight:600;transition:transform .3s,border-color .3s}
+.universities img{width:100%;height:72px;object-fit:contain;margin-bottom:12px}
+.universities a:hover,.universities a:focus-visible{transform:translateY(-4px);border-color:#ff9162}
+.gallerytitle{font-size:32px;margin-bottom:20px}
+@media(max-width:800px){.universities{grid-template-columns:repeat(2,minmax(0,1fr))}.universities a:last-child{grid-column:span 2}.offers{padding:16px}.offer-intro{gap:14px;align-items:flex-start;display:grid;grid-template-columns:auto 1fr}.offer-intro div{display:contents}.offer-intro h2{align-self:center}.offer-intro p{grid-column:span 2;margin:0}.universities img{max-width:165px}}
